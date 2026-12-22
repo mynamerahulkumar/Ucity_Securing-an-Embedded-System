@@ -1,0 +1,110 @@
+===== openssl s_client -connect server:8443 -servername server -CAfile rootCA.crt -cert client.crt -key client.key =====
+CONNECTED(00000003)
+---
+Certificate chain
+ 0 s:C=US, O=Embedded Security, CN=server
+   i:C=US, O=Embedded Security, CN=Embedded Root CA
+   a:PKEY: RSA, 2048 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Dec 22 18:13:33 2026 GMT; NotAfter: Mar 26 18:13:33 2029 GMT
+ 1 s:C=US, O=Embedded Security, CN=Embedded Root CA
+   i:C=US, O=Embedded Security, CN=Embedded Root CA
+   a:PKEY: RSA, 4096 (bit); sigalg: sha256WithRSAEncryption
+   v:NotBefore: Dec 22 18:13:33 2026 GMT; NotAfter: Dec 19 18:13:33 2036 GMT
+---
+Server certificate
+-----BEGIN CERTIFICATE-----
+MIIEWTCCAkGgAwIBAgIUVNqNDRrcqadpWsV3DBy4N4gSux8wDQYJKoZIhvcNAQEL
+BQAwRDELMAkGA1UEBhMCVVMxGjAYBgNVBAoMEUVtYmVkZGVkIFNlY3VyaXR5MRkw
+FwYDVQQDDBBFbWJlZGRlZCBSb290IENBMB4XDTI2MTIyMjE4MTMzM1oXDTI5MDMy
+NjE4MTMzM1owOjELMAkGA1UEBhMCVVMxGjAYBgNVBAoMEUVtYmVkZGVkIFNlY3Vy
+aXR5MQ8wDQYDVQQDDAZzZXJ2ZXIwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEK
+AoIBAQCoqojKVbfqgeqr8agXMkNp2qBB7e0AODuT0Q5BkY+ISc2h8p9DLXRFZcu7
+wTrJIk0/ntGXDy8UfZXODzsuNGrSd8Meo07wrIINowYzPALssT+RCIlEaGmt+Yi3
+D9oIJEJgHgNPajXJuP55HtMupY86A1ZqtidKUFE1kLJqTiNPZMQpVuTQkFF3UBuT
+98zNPLXOhlseF7vmZWr6xcoqobKytqjB1Z0QotjJi2v5a9ZngrrtamU03OOJBedP
+wAWEnmOIK3bqskAMiewOud8yS/QIkfZZ54dWDHAgPti1cDmOxQKvGjOQodI5TkNx
+9y26jIqzh9MQDD4kQx629joUe1uJAgMBAAGjTTBLMAkGA1UdEwQCMAAwCwYDVR0P
+BAQDAgWgMBMGA1UdJQQMMAoGCCsGAQUFBwMBMBwGA1UdEQQVMBOCBnNlcnZlcoIJ
+bG9jYWxob3N0MA0GCSqGSIb3DQEBCwUAA4ICAQAjt7fKHBx5VFG8CZWRsEtPKozU
+bJNdQdK+DrSOcN0MDnvTp37wF27AjfCRrIuEwfZ/EznqUHf06cNOAgEv/H984xvB
+1Z+yECNXx9YEacdNr8txH+dgddNiK6iYqtYqTOzlPkJNhDC0ZmRLpLDI+QdaFf3l
+H8Br8i1tmdpDD3chpqPF14HggOTbpzolTO12gpkmRfw2SvdUABCRnltZjTfq5Fl/
+zoN/9eIjd5hu0t7/PaaauqPHPKFhPOR5fvREvHfi8Q24vLvrbun83FBZihXqYLAx
+RcWgftnrRu11dgLE3P2SWFC52w1nOUERpdteOz6wvQXog3DB0yTSDuIPquv0jA1L
+LF8LAZPrx+wZOIohj/NDurreP/S3LXoFMjGx4/peUh2eIxkX0kZlzakleG3JVwdZ
+pJVEEhdMPYlj+7TDPnx3CdtIQfVaweCsV/SAgix3BXq2PJvjnsoY9JtP0tK491wF
+2kWyL1Vkp1UpepTJzNfO3SKymAGPPAWnllNo3LMqWrzhX292i0I9LGjxmqEUPWvI
+HePYYZXXKonSJx9zcqGf0kl2kyh8j6mw+C3PJpvKC5eD1H86msJtcK1yopE75MOx
+LKse2pethIxvkoAWnnruF4n5o+o5kCERFOAH0AP6Dlz/9tBkNZDiDutxbDvr22nZ
+mrOFXQystfyWKajCzQ==
+-----END CERTIFICATE-----
+subject=C=US, O=Embedded Security, CN=server
+issuer=C=US, O=Embedded Security, CN=Embedded Root CA
+---
+No client certificate CA names sent
+Requested Signature Algorithms: id-ml-dsa-65:id-ml-dsa-87:id-ml-dsa-44:ECDSA+SHA256:ECDSA+SHA384:ECDSA+SHA512:ed25519:ed448:ecdsa_brainpoolP256r1_sha256:ecdsa_brainpoolP384r1_sha384:ecdsa_brainpoolP512r1_sha512:rsa_pss_pss_sha256:rsa_pss_pss_sha384:rsa_pss_pss_sha512:RSA-PSS+SHA256:RSA-PSS+SHA384:RSA-PSS+SHA512:RSA+SHA256:RSA+SHA384:RSA+SHA512
+Shared Requested Signature Algorithms: id-ml-dsa-65:id-ml-dsa-87:id-ml-dsa-44:ECDSA+SHA256:ECDSA+SHA384:ECDSA+SHA512:ed25519:ed448:ecdsa_brainpoolP256r1_sha256:ecdsa_brainpoolP384r1_sha384:ecdsa_brainpoolP512r1_sha512:rsa_pss_pss_sha256:rsa_pss_pss_sha384:rsa_pss_pss_sha512:RSA-PSS+SHA256:RSA-PSS+SHA384:RSA-PSS+SHA512:RSA+SHA256:RSA+SHA384:RSA+SHA512
+Peer signing digest: SHA256
+Peer signature type: rsa_pss_rsae_sha256
+Negotiated TLS1.3 group: X25519MLKEM768
+---
+SSL handshake has read 4206 bytes and written 4162 bytes
+Verification: OK
+---
+New, TLSv1.3, Cipher is TLS_AES_256_GCM_SHA384
+Protocol: TLSv1.3
+Server public key is 2048 bit
+This TLS version forbids renegotiation.
+Compression: NONE
+Expansion: NONE
+No ALPN negotiated
+Early data was not sent
+Verify return code: 0 (ok)
+---
+
+===== cat received_update.bin | strings =====
+software_update.binUT	
+*kux
+SOFTWAREUPDATE
+K3us
+##>GR>
+zCO|
+j6h!
+_KC?cSg,Y
+*}?Z
+x:j^
+B}5v
+i$={
+Y}dl
+}cL5
+]daq
+\hLCHECKSUMPK
+software_update.sigUT	
+*kux
+|]l40y
+checksum.txtUT	
+*kux
+software_update.crtUT	
+*kux
+=&{a
+&p]m
+>#gh*
++":L
+Hp32
+&t^Dl
+(r@ 
+fSC$Gr;N]
+:MS&N
+m|]5r
+at|o
+j2q$|
+`{SYOK
+s)t[
+software_update.binUT
+*kux
+software_update.sigUT
+*kux
+checksum.txtUT
+*kux
+software_update.crtUT
+*kux

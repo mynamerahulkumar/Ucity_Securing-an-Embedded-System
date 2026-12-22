@@ -1,0 +1,47 @@
+# Generated credentials and secrets
+hashed_users.txt
+hashed_users.txt.tmp
+*.key
+*.csr
+*.srl
+*.pem
+rootCA.key
+software_update.key
+
+# Generated certificates may be recreated by scripts; keep private keys out of git
+project/starter/step6/certs/
+project/starter/step6/client/*.key
+project/starter/step6/server/*.key
+project/starter/step6/client/*.crt
+project/starter/step6/server/*.crt
+project/starter/step6/client/rootCA.key
+project/starter/step6/server/rootCA.key
+
+# Received or packaged updates
+received_update.bin
+received_update.zip
+software_update.zip
+software_update.sig
+checksum.txt
+update_extracted/
+project/starter/step6/server/update_package/
+
+# Build artifacts
+login
+generate_hashed_users
+project/starter/step6/client/client
+project/starter/step6/client/verify_update
+project/starter/step6/server/server
+*.o
+
+# Local test output
+project/tests/tmp/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/

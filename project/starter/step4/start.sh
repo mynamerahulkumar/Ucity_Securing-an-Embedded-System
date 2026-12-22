@@ -1,18 +1,22 @@
 #!/bin/bash
+set -euo pipefail
 
-# Function to handle termination signals
 term_handler() {
   echo "Received termination signal. Exiting..."
   exit 0
 }
 
-# Trap termination signals
 trap 'term_handler' INT TERM
 
-#run generate hashed users
-/app/generate_hashed_users
+umask 077
+
+# Generate hashes only when the credential store is missing so lockout state
+# survives application restarts.
+if [ ! -f /app/hashed_users.txt ]; then
+  /app/generate_hashed_users
+fi
+chmod 600 /app/hashed_users.txt /app/users.txt
 
 while true; do
-  gdb -ex "run" -ex "quit" -ex "bt" --args /app/login
-#  /app/login
+  /app/login || true
 done
