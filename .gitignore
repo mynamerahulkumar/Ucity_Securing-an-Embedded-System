@@ -37,6 +37,13 @@ project/starter/step6/server/server
 # Local test output
 project/tests/tmp/
 
+# Local runbooks, tests, and helper reports
+project/docs/
+project/tests/
+project/test_results.md
+project/rubric_compliance_report.md
+project/starter/README.md
+
 # OS and editor junk
 .DS_Store
 Thumbs.db

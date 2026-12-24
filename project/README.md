@@ -12,8 +12,6 @@ Field devices authenticate local users, collect operational data, and download s
 4. The update server and device client communicate with mutual TLS 1.3 on port 8443.
 5. The client accepts an update only after certificate, signature, and checksum verification succeed.
 
-Diagrams, module maps, and the self-run execute path are in [docs/architecture.md](docs/architecture.md).
-
 ## Technology stack
 
 - C
@@ -31,9 +29,6 @@ project/
 ├── user_role_matrix.md
 ├── step5_hardening_report.md
 ├── output.txt
-├── test_results.md
-├── rubric_compliance_report.md
-├── tests/
 └── starter/
     ├── step3/   password hashing and login
     ├── step4/   overflow protection and lockout
@@ -172,24 +167,6 @@ The client extracts the archive and runs [starter/step6/client/verify_update.c](
 3. the SHA-256 checksum matches `checksum.txt`
 
 Otherwise the client rejects the update and does not install or execute the binary.
-
-## Testing
-
-```bash
-cd project/tests
-./run_all.sh
-```
-
-Individual scripts:
-
-- [tests/test_password_security.sh](tests/test_password_security.sh)
-- [tests/test_buffer_overflow.sh](tests/test_buffer_overflow.sh)
-- [tests/test_login_lockout.sh](tests/test_login_lockout.sh)
-- [tests/test_service_hardening.sh](tests/test_service_hardening.sh)
-- [tests/test_tls.sh](tests/test_tls.sh)
-- [tests/test_software_update.sh](tests/test_software_update.sh)
-
-Observed results are recorded in [test_results.md](test_results.md). Rubric status is recorded in [rubric_compliance_report.md](rubric_compliance_report.md).
 
 ## Expected outputs
 
