@@ -43,6 +43,8 @@ project/tests/
 project/test_results.md
 project/rubric_compliance_report.md
 project/starter/README.md
+project/cli_result.md
+cli_result.md
 
 # OS and editor junk
 .DS_Store
